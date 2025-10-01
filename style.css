@@ -1,0 +1,27 @@
+.parent{
+    border: 1px #001A6E solid;
+    width: 280px;
+    height: 380px;
+    border-radius: 10px;
+    margin-top: 5%;
+    margin-left: 40%;
+    
+
+}
+.photo{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+}
+.text1{
+    font-size:large;
+    font-weight: bolder;
+    padding-left: 3px;
+
+}
+.text2{
+    color: #647FBC;
+    padding-top: 0px;
+    padding-left: 3px;
+    font-size: small;
+}
